@@ -10,6 +10,31 @@ An advanced security research repository containing structured analysis handbook
 
 ---
 
+Here is the fully updated, production-ready README.md for your Cyber-Security repository, complete with a prominent ⚠️ Security Disclaimer & Warning section placed right at the top to ensure absolute compliance with ethical hacking standards and GitHub guidelines:
+
+Markdown
+# Cyber-Security: Penetration Testing & Binary Exploitation Laboratory
+
+An advanced security research repository containing structured analysis handbooks, binary exploitation walk-throughs, memory layout vectors, and web application vulnerability validation modules.
+
+![Language](https://img.shields.io/badge/Exploitation-Python%20%2F%20Pwntools-blue?logo=python&logoColor=white)
+![Domain](https://img.shields.io/badge/Domain-Cybersecurity%20%2F%20Pentesting-red)
+![Subsystems](https://img.shields.io/badge/Focus-Binary%20%2F%20Network%20%2F%20Web-orange)
+![Framework](https://img.shields.io/badge/Framework-Metasploit%20%2F%20GDB--GEF-green)
+![Environment](https://img.shields.io/badge/Environment-Kali%20Linux%20%2F%20x86--64-lightgrey?logo=kali-linux&logoColor=white)
+
+---
+
+## ⚠️ Security Disclaimer & Warning
+
+> [!WARNING]
+> **EDUCATIONAL PURPOSES ONLY:** The materials, scripts, and methodologies documented in this repository are intended solely for academic research, authorized penetration testing, and defensive security posture development. 
+> 
+> Unauthorized access to remote systems, networks, or binaries without explicit, written legal consent from the resource owner is strictly illegal and punishable under international cybercrime laws. The author assumes absolutely no liability for misuse, collateral damage, or illegal execution of these proof-of-concept techniques. **Always test exclusively inside isolated, sandboxed laboratory environments.**
+
+---
+
+---
 ## 🌐 Engine Overview
 
 The Cyber-Security laboratory framework focuses on vulnerability detection, runtime memory corruption vectors, and offensive posture evaluation under Linux architectures. Spanning step-by-step buffer overflow exploits across 32-bit and 64-bit processes, Metasploit payload generation pipelines (`msfvenom`), privilege escalation mappings, and OWASP Top 10 web vulnerabilities, this repository decouples static source code reviews from dynamic payload injection phases.
